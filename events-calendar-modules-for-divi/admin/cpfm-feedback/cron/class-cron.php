@@ -253,6 +253,8 @@ if ( ! class_exists( 'CPFM_Usage_Cron' ) ) {
 			} else {
 				$extra_details['onboarding_data'] = array();
 			}
+			// Registration key this plugin used in cpfm_register() (e.g. 'twae').
+			$extra_details['plugin_id'] = sanitize_key( $id );
 
 			$site_url      = get_site_url();
 
