@@ -3,9 +3,9 @@ Contributors: satindersingh, narinder-singh, coolplugins, eventscalendaraddons
 Donate link: https://donate.stripe.com/5kQdR92iBevO75WbPm6c00i
 Tags: the events calendar, event calendar, events, divi theme, divi module
 Requires at least: 5.0
-Tested up to: 7.1
-Requires PHP: 7.2
-Stable tag: 1.2.4
+Tested up to: 7.2
+Requires PHP: 7.4
+Stable tag: 1.2.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -144,6 +144,11 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 5. Events List Module Settings
 
 == Changelog ==
+
+= 1.2.5 | 14 Dec 2026 =
+* Updated: The Bricks Builder and Events Shortcode walkthrough videos.
+* Tested upto: The Events Calendar version 6.18.6.
+* Tested upto: WordPress version 7.2.
 
 = 1.2.4 | 05 Nov 2026 =
 * Improved: Updated the Event Loop Builder label and added Free and Pro tutorial videos to the Dashboard's Listing Method tab.
